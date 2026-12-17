@@ -1,0 +1,1 @@
+CRITICAL_CONFIG: firewall=enabled; auto_update=true
